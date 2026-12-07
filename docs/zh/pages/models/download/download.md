@@ -52,7 +52,7 @@
     modelscope download --model 'Qwen/Qwen2-7b' tokenizer.json
 ```
 
-### 指定下载多个个文件
+### 指定下载多个文件
 
 ```shell
     modelscope download --model 'Qwen/Qwen2-7b' tokenizer.json config.json

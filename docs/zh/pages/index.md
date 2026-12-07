@@ -2,8 +2,8 @@
 
 Unofficial mirror of [ModelScope Docs](https://www.modelscope.cn/docs).
 
-- Source version: `20261119153456`
-- CDN: `https://resouces.modelscope.cn/document/docdata/2026-11-19_15-34-CN-d79a89dd-9f1f-4238-b00b-c5dc70a93559`
+- Source version: `20261207141520`
+- CDN: `https://resouces.modelscope.cn/document/docdata/2026-12-7_14-14-CN-f996681a-0491-4973-ba48-9634f65d6530`
 - Pages: 327
 
 ## Top sections

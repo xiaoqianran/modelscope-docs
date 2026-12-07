@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-06T16:55:55.991Z",
+  "fetchedAt": "2026-12-07T21:37:33.767Z",
   "method": "modelscope-cdn-dist",
   "locales": [
     {
       "locale": "en",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-11-19_15-35-EN-a0c4fa36-e6f8-43cc-b274-c80346e0b77e",
-      "version": "20261119153534",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-7_14-15-EN-3568a028-7c45-464f-aa3a-ec08028d3142",
+      "version": "20261207141558",
       "ok": 222,
       "failed": 101
     },
     {
       "locale": "zh",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-11-19_15-34-CN-d79a89dd-9f1f-4238-b00b-c5dc70a93559",
-      "version": "20261119153456",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-7_14-14-CN-f996681a-0491-4973-ba48-9634f65d6530",
+      "version": "20261207141520",
       "ok": 327,
       "failed": 0
     }
@@ -2062,7 +2062,7 @@
         "path": "models/download/download_CN.md",
         "url": "download",
         "key": "0-2-1",
-        "bytes": 9567
+        "bytes": 9564
       },
       {
         "ok": true,
