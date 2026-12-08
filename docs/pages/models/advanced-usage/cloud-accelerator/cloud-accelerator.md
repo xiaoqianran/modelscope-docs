@@ -16,10 +16,9 @@ Current intranet acceleration support status by region:
 | Shanghai* | ✅ | ✅ | ✅ | ✅ | cn-shanghai |
 | Beijing* | ✅ | ✅ | ✅ | ✅ | cn-beijing |
 | Zhangjiakou | ✅ | ✅ | ✅ | ✅ | cn-zhangjiakou |
-| Ulanqab | ✅ | ✅ | ✅ | ✅ | cn-wulanchabu |
 | US (Silicon Valley)* | ✅ | ✅ | ✅ | ✅ | us-west-1 |
 
-The regions **Hangzhou, Zhangjiakou, and Ulanqab** support full intranet acceleration for all models. Other regions provide dynamic **selective partial acceleration**. If you encounter specific models that don't support intranet acceleration in your region even after filing for intranet acceleration, please email contact@modelscope.cn to request inclusion of this model in the intranet acceleration scope. The platform will consider such requests on a case-by-case basis.
+The regions **Hangzhou and Zhangjiakou** support full intranet acceleration for all models. Other regions provide dynamic **selective partial acceleration**. If you encounter specific models that don't support intranet acceleration in your region even after filing for intranet acceleration, please email contact@modelscope.cn to request inclusion of this model in the intranet acceleration scope. The platform will consider such requests on a case-by-case basis.
 
 > [!NOTE]
 > Besides PVL, when using ModelScope SDK or CLI for model downloads in cloud environments,
@@ -39,8 +38,6 @@ PrivateLink endpoint service names by region:
 - Zhangjiakou
   - com.aliyuncs.privatelink.cn-zhangjiakou.epsrv-8vb3mcyuxd4th912159k
   - com.aliyuncs.privatelink.cn-zhangjiakou.epsrv-8vbkgy1ygoiri8e879ss
-- Ulanqab
-  - com.aliyuncs.privatelink.cn-wulanchabu.epsrv-0jlfpt0n07y08njng076
 - US (Silicon Valley)
   - com.aliyuncs.privatelink.us-west-1.epsrv-rj9bfqwe4r3sfmepvwi7
 

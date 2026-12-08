@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-07T21:37:33.767Z",
+  "fetchedAt": "2026-12-08T20:10:43.784Z",
   "method": "modelscope-cdn-dist",
   "locales": [
     {
       "locale": "en",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-7_14-15-EN-3568a028-7c45-464f-aa3a-ec08028d3142",
-      "version": "20261207141558",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-8_15-9-EN-8665d2f0-d848-4580-9709-3f32c889b1ac",
+      "version": "20261208151010",
       "ok": 222,
       "failed": 101
     },
     {
       "locale": "zh",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-7_14-14-CN-f996681a-0491-4973-ba48-9634f65d6530",
-      "version": "20261207141520",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-8_15-8-CN-932d38bb-5924-41aa-8708-58c5bc4661ae",
+      "version": "20261208150931",
       "ok": 327,
       "failed": 0
     }
@@ -125,7 +125,7 @@
         "path": "models/advanced-usage/cloud-accelerator/cloud-accelerator_EN.md",
         "url": "cloud-accelerator",
         "key": "0-2-6-3",
-        "bytes": 5093
+        "bytes": 4951
       },
       {
         "ok": true,
@@ -2134,7 +2134,7 @@
         "path": "models/advanced-usage/cloud-accelerator/cloud-accelerator_CN.md",
         "url": "cloud-accelerator",
         "key": "0-2-6-3",
-        "bytes": 4802
+        "bytes": 8326
       },
       {
         "ok": true,
@@ -2143,7 +2143,7 @@
         "path": "models/advanced-usage/cen-accelerator/cen-accelerator_CN.md",
         "url": "cen-accelerator",
         "key": "0-2-6-4",
-        "bytes": 12093
+        "bytes": 12259
       },
       {
         "ok": true,
