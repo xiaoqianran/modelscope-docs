@@ -2,7 +2,7 @@
 
 Official bilingual documentation mirror.
 
-- EN: 222 pages (version 20261208151010)
-- ZH: 327 pages (version 20261208150931)
+- EN: 222 pages (version 20261209172637)
+- ZH: 328 pages (version 20261209172557)
 
 Source: https://www.modelscope.cn/docs

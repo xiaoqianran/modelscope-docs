@@ -16,6 +16,7 @@
   "直接运行llamafile格式模型": "models/advanced-usage/llamafile",
   "阿里云内网环境加速": "models/advanced-usage/cloud-accelerator",
   "跨地域内网加速下载（CEN）": "models/advanced-usage/cen-accelerator",
+  "PrivateLink（PVL）内网接入": "models/advanced-usage/pvl-accelerator",
   "发起Pull-Requests": "models/advanced-usage/pull-requests",
   "数据集": "datasets",
   "数据集介绍": "datasets/intro",

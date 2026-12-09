@@ -16,6 +16,7 @@
   "Run Llamafile Format Models Directly": "models/advanced-usage/llamafile",
   "Alibaba Cloud Intranet Acceleration": "models/advanced-usage/cloud-accelerator",
   "cen-accelerator": "models/advanced-usage/cen-accelerator",
+  "pvl-accelerator": "models/advanced-usage/pvl-accelerator",
   "Submit Pull Requests": "models/advanced-usage/pull-requests",
   "Datasets": "datasets",
   "Dataset Introduction": "datasets/intro",

@@ -157,12 +157,21 @@
               "md": true
             },
             {
+              "title": "PrivateLink（PVL）内网接入",
+              "filename": "pvl-accelerator",
+              "url": "pvl-accelerator",
+              "path": "models/advanced-usage/pvl-accelerator/pvl-accelerator_CN.md",
+              "intlDisabled": false,
+              "key": "0-2-6-5",
+              "md": true
+            },
+            {
               "title": "发起Pull-Requests",
               "filename": "pull-requests",
               "url": "pull-requests",
               "path": "models/advanced-usage/pull-requests/pull-requests_CN.md",
               "intlDisabled": false,
-              "key": "0-2-6-5",
+              "key": "0-2-6-6",
               "md": true
             }
           ],

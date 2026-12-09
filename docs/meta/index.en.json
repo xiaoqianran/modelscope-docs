@@ -157,12 +157,21 @@
               "key": "0-2-6-4"
             },
             {
+              "title": "pvl-accelerator",
+              "filename": "pvl-accelerator",
+              "url": "pvl-accelerator",
+              "path": "models/advanced-usage/pvl-accelerator",
+              "dir": true,
+              "intlDisabled": false,
+              "key": "0-2-6-5"
+            },
+            {
               "title": "Submit Pull Requests",
               "filename": "pull-requests",
               "url": "pull-requests",
               "path": "models/advanced-usage/pull-requests/pull-requests_EN.md",
               "intlDisabled": false,
-              "key": "0-2-6-5",
+              "key": "0-2-6-6",
               "md": true
             }
           ],
