@@ -20,8 +20,8 @@ ModelScope Notebook is based on Jupyter Notebook and provides an out-of-the-box 
 - Free Notebook environments all provide a certain amount of storage space. Currently, Notebooks based on PAI-DSW instances provide **100GB** of free persistent storage, mounted under the default **/mnt/workspace** directory. For data that needs to be persistently saved, please ensure it is saved under /mnt/workspace/ before closing the instance. **Data placed in other paths will be automatically cleared after the instance is closed**.
 - You can use the `du -sh /mnt/workspace` command to check your current free persistent storage usage and clean up unnecessary files promptly.
 - The free storage provided by the platform is intended to facilitate developer usage and **does not provide SLA guarantees**. Please **do not store any sensitive private data or important data**, and always back up all data yourself to avoid loss. Additionally, if an account remains **inactive for a long time (more than 365 days)**, the platform may clear the corresponding account's persistent storage data.
-- EAIS Notebook does not currently support persistent data storage.
 - If you are using paid DSW or EAIS resources for Notebook, you can mount cloud storage resources according to the relevant cloud product documentation.
+- Additionally, if your Notebook access is suspended due to violations of platform policies, your Notebook will become inaccessible, and all data in persistent storage will be deleted. Please ensure compliant use of Notebook and maintain your own data backups.
 
 ## Running Model Inference, Evaluation, and Other Examples in Notebook
 When using models from ModelScope through ModelScope Notebook, all dependency environments are pre-installed and **ready to use directly**.

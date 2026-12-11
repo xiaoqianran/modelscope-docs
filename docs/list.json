@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-09T23:16:49.950Z",
+  "fetchedAt": "2026-12-11T01:21:19.463Z",
   "method": "modelscope-cdn-dist",
   "locales": [
     {
       "locale": "en",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-9_17-26-EN-675553a7-ae60-48c7-b05b-52768b48a10b",
-      "version": "20261209172637",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-10_21-38-EN-ea71ad2d-6c18-4375-b771-874252c91356",
+      "version": "20261210213838",
       "ok": 222,
       "failed": 101
     },
     {
       "locale": "zh",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-9_17-25-CN-b7b5262c-e208-4960-b6b6-fc44c9470f50",
-      "version": "20261209172557",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-10_21-37-CN-5fed3c1c-55dc-4fc9-ae6d-58f907d8654a",
+      "version": "20261210213800",
       "ok": 328,
       "failed": 0
     }
@@ -332,7 +332,7 @@
         "path": "notebook/intro/intro_EN.md",
         "url": "intro",
         "key": "0-5-0",
-        "bytes": 12752
+        "bytes": 12945
       },
       {
         "ok": true,
@@ -2359,7 +2359,7 @@
         "path": "notebook/intro/intro_CN.md",
         "url": "intro",
         "key": "0-5-0",
-        "bytes": 10255
+        "bytes": 10439
       },
       {
         "ok": true,
