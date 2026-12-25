@@ -6,12 +6,14 @@ ModelScope provides open-source models as a service through API Inference, stand
 - ModelScope's inference API Inference aims to provide developers with a free and convenient way to call models. **Please do not use it for online tasks requiring high concurrency or SLA guarantees**. If you have commercial usage requirements, we recommend using APIs from commercial platforms.
 - The free inference API is powered by Alibaba Cloud computing resources. **Your ModelScope account must first be [linked to an Alibaba Cloud account](../../account-management-and-organization/Alibaba-Cloud-Account-Binding-and-Authorization-Tutorial.md)**. Additionally, to prevent abuse, the corresponding cloud account must have completed [**real-name verification**](https://help.aliyun.com/zh/account/real-name-authentication) before you can use API Inference normally.
 - The allowed concurrency for different models will be dynamically rate-limited according to platform load, with the principle of **ensuring normal single-concurrency usage for developers**.
-- API Inference calls can be redeemed by magicubes. The costs are grouped into three tiers based on model size and compute requirements:
-   *   **Lightweight models**: ~0.5 Magicubes per call
-   *   **Standard models**: ~1 Magicube per call  
-   *   **Flagship models**: ~2 Magicubes per call
+- You can redeem free Magicubes from ModelScope for API Inference calls. The cost per call falls into one of three tiers based on the required compute resources and model size:
+  - **Lightweight models**: 0.5 Magicubes per call
+  - **Standard models**: 1 Magicube per call
+  - **Flagship models**: 2 Magicubes per call
 
 Please refer to [Magicube Rewards Program](../../Magicube/Magicube Rewards Program.md) for further details.
+
+ModelScope's free API Inference service is for developers to try out basic model capabilities and evaluate model performance. Do not abuse the service. Examples of abuse include, but are not limited to, continuing to send requests after receiving an HTTP 429 (Too Many Requests) response and repeatedly calling models that have been removed from the service. If ModelScope detects abuse, it will restrict the affected accounts' use of Magicubes. Repeated violations may result in a permanent account ban.
 
 # View API Inference Magicuble Cost
 In the top-right corner of the code example, when "ModelScope Community" is selected as the API provider, the "Estimated Magicuble Cost" is displayed to the left of the provider name.

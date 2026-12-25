@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-24T15:34:57.581Z",
+  "fetchedAt": "2026-12-25T15:36:12.328Z",
   "method": "modelscope-cdn-dist",
   "locales": [
     {
       "locale": "en",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-10_21-38-EN-ea71ad2d-6c18-4375-b771-874252c91356",
-      "version": "20261210213838",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-25_15-46-EN-1c9ee486-41af-4812-9846-3adb2becd5a4",
+      "version": "20261225154700",
       "ok": 222,
       "failed": 101
     },
     {
       "locale": "zh",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-10_21-37-CN-5fed3c1c-55dc-4fc9-ae6d-58f907d8654a",
-      "version": "20261210213800",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-25_15-45-CN-d45c19e0-240f-4408-a551-8fed1f236812",
+      "version": "20261225154621",
       "ok": 328,
       "failed": 0
     }
@@ -1286,7 +1286,7 @@
         "path": "model-service/API-Inference/limits/limits_EN.md",
         "url": "limits",
         "key": "0-16-0-1",
-        "bytes": 3606
+        "bytes": 4110
       },
       {
         "ok": true,
@@ -3907,7 +3907,7 @@
         "path": "model-service/API-Inference/limits/limits_CN.md",
         "url": "limits",
         "key": "0-16-0-1",
-        "bytes": 3180
+        "bytes": 3533
       },
       {
         "ok": true,
