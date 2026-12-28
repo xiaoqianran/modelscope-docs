@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-27T15:14:44.433Z",
+  "fetchedAt": "2026-12-28T18:49:58.410Z",
   "method": "modelscope-cdn-dist",
   "locales": [
     {
       "locale": "en",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-25_15-46-EN-1c9ee486-41af-4812-9846-3adb2becd5a4",
-      "version": "20261225154700",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-28_16-34-EN-6cb174d1-7ac1-411e-ad7f-9246848ed512",
+      "version": "20261228163434",
       "ok": 222,
       "failed": 101
     },
     {
       "locale": "zh",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-25_15-45-CN-d45c19e0-240f-4408-a551-8fed1f236812",
-      "version": "20261225154621",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-28_16-33-CN-77101389-893a-4ec4-b864-9d5c8c202eaa",
+      "version": "20261228163355",
       "ok": 328,
       "failed": 0
     }
@@ -98,7 +98,7 @@
         "path": "models/discovery/discovery_EN.md",
         "url": "discovery",
         "key": "0-2-5",
-        "bytes": 2829
+        "bytes": 2783
       },
       {
         "ok": true,
