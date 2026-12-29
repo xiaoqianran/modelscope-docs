@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-28T18:49:58.410Z",
+  "fetchedAt": "2026-12-29T16:21:34.896Z",
   "method": "modelscope-cdn-dist",
   "locales": [
     {
       "locale": "en",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-28_16-34-EN-6cb174d1-7ac1-411e-ad7f-9246848ed512",
-      "version": "20261228163434",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-29_18-7-EN-35e0bd6f-aa71-4a91-a469-0801501f76df",
+      "version": "20261229180751",
       "ok": 222,
       "failed": 101
     },
     {
       "locale": "zh",
-      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-28_16-33-CN-77101389-893a-4ec4-b864-9d5c8c202eaa",
-      "version": "20261228163355",
+      "prefix": "https://resouces.modelscope.cn/document/docdata/2026-12-29_18-6-CN-f1b849ae-9cb4-4cb3-981a-46eb2a15c7d6",
+      "version": "20261229180712",
       "ok": 328,
       "failed": 0
     }
@@ -1718,7 +1718,7 @@
         "path": "agreements/licenses/licenses_EN.md",
         "url": "licenses",
         "key": "0-24-3",
-        "bytes": 1356
+        "bytes": 1450
       },
       {
         "ok": true,
@@ -4672,7 +4672,7 @@
         "path": "agreements/licenses/licenses_CN.md",
         "url": "licenses",
         "key": "0-24-3",
-        "bytes": 1158
+        "bytes": 1229
       },
       {
         "ok": true,
